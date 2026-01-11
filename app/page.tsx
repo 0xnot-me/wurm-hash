@@ -245,7 +245,7 @@ export default function Home() {
       {/* GitHub Section */}
       <section className="w-full max-w-xl">
         <a
-          href="https://github.com/yourusername/wurm-decrypt"
+          href="https://github.com/0xnot-me/wurm-hash"
           target="_blank"
           rel="noopener noreferrer"
           className="block border border-[#2a2a2a] bg-[#111111] hover:bg-[#1a1a1a] rounded-sm overflow-hidden transition-colors"
